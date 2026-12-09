@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#s12">12. TRANSACTIONS AND CONCURRENCY</a>
 │   │

@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#n8">8. AZURE COSMOS DB INTERMEDIATE</a>
 │   │

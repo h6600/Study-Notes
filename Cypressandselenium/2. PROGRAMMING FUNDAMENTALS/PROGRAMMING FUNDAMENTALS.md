@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#t2">2. PROGRAMMING FUNDAMENTALS</a>
 │   │

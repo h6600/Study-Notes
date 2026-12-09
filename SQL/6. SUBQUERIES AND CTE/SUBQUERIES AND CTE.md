@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#s6">6. SUBQUERIES AND CTE</a>
 │   │

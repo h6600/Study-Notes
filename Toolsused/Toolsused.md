@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 .NET DEVELOPMENT TOOLS
 │
 ├── 1. CODE EDITORS AND IDEs

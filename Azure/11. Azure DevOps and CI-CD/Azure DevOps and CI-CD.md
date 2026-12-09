@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-devops-ci-cd">11. Azure DevOps and CI/CD ⭐</a>
 │   ├── <a href="#azure-repos">Azure Repos</a>

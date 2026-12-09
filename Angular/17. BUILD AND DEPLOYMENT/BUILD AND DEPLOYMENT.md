@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <a id="17-build-and-deployment"></a>
 # 17. BUILD AND DEPLOYMENT
 

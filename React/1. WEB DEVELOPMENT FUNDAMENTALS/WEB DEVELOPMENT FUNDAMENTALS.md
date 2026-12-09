@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#web-fundamentals">1. WEB DEVELOPMENT FUNDAMENTALS</a>
 │   │

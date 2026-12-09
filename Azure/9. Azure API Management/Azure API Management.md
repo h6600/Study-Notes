@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-api-management">9. Azure API Management</a>
 │   ├── <a href="#api-gateway">API Gateway</a>

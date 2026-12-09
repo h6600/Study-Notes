@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <a id="angular-introduction"></a>
 # 2. ANGULAR INTRODUCTION
 

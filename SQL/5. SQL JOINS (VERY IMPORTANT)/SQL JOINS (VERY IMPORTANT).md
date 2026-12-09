@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#s5">5. SQL JOINS (VERY IMPORTANT)</a>
 │   │

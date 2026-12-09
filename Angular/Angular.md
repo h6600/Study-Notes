@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 ANGULAR COMPLETE ROADMAP
 │
 ├── 1. WEB DEVELOPMENT FUNDAMENTALS

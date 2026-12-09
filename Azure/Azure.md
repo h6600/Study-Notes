@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 AZURE INTERVIEW ROADMAP
 │
 ├── 1. Azure Fundamentals

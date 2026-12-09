@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#debugging-and-performance">10. DEBUGGING AND PERFORMANCE</a>
 │   ├── <a href="#visual-studio-debugger">Visual Studio Debugger</a>

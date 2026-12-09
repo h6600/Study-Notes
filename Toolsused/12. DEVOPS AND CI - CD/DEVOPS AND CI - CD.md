@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#devops-ci-cd">12. DEVOPS AND CI/CD</a>
 │   ├── <a href="#azure-devops">Azure DevOps</a>

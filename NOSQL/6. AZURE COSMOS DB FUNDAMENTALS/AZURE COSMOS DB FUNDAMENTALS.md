@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#n6">6. AZURE COSMOS DB FUNDAMENTALS</a>
 │   │

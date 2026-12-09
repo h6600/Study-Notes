@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-networking">13. Azure Networking</a>
 │   ├── <a href="#virtual-network">Virtual Network</a>

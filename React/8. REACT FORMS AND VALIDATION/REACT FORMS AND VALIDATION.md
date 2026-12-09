@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#r8-01">8. REACT FORMS AND VALIDATION</a>
 │   │

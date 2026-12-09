@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#security-tools">15. SECURITY TOOLS</a>
 │   ├── <a href="#microsoft-entra-id">Microsoft Entra ID</a>

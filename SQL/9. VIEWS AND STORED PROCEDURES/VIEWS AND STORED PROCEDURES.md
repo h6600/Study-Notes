@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#s9">9. VIEWS AND STORED PROCEDURES</a>
 │   │

@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#r5">5. REACT HOOKS (VERY IMPORTANT)</a>
 │   │

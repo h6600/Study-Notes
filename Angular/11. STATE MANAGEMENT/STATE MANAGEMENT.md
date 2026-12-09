@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 **Topic tree navigation:** Click any topic to jump to its notes.
 
 <pre>

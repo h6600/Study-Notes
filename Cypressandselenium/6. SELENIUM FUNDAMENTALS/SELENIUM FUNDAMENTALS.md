@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#t6">6. SELENIUM FUNDAMENTALS</a>
 │   │

@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#code-quality">8. CODE QUALITY</a>
 │   ├── <a href="#sonarqube">SonarQube</a>

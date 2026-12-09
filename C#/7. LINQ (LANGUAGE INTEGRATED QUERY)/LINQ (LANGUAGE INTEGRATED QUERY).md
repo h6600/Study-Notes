@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#linq">7. LINQ (LANGUAGE INTEGRATED QUERY)</a>
 │   │

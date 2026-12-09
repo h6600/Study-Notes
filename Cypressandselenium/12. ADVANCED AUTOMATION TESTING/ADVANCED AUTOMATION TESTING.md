@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#t12">12. ADVANCED AUTOMATION TESTING</a>
 │   │

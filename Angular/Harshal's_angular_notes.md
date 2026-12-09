@@ -1,4 +1,6 @@
-# Samidha's Angular Notes
+﻿Notes are prepared by Harshal Dhake
+
+# Harshal's Angular Notes
 
 ## 1) What is Angular? Why do we use Angular?
 
@@ -219,7 +221,7 @@ An Angular component mainly consists of 3 files (plus an optional test file):
 **Component (`.ts`)**
 ```typescript
 export class AppComponent {
-  name = 'Samidha';
+  name = 'Harshal';
 }
 ```
 **Template (`.html`)**
@@ -228,7 +230,7 @@ export class AppComponent {
 ```
 **Output:**
 ```text
-Hello Samidha
+Hello Harshal
 ```
 
 ---

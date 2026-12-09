@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#n5">5. COLLECTIONS AND GENERICS</a>
 │   │

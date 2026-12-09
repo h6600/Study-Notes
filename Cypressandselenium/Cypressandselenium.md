@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 AUTOMATION TESTING COMPLETE ROADMAP
 │
 ├── 1. SOFTWARE TESTING FUNDAMENTALS

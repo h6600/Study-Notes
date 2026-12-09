@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#sql-database-tools">5. SQL DATABASE TOOLS</a>
 │   ├── <a href="#ssms">SQL Server Management Studio (SSMS)</a>

@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#infrastructure-as-code">12. Infrastructure as Code</a>
 │   ├── <a href="#arm-templates">ARM Templates</a>

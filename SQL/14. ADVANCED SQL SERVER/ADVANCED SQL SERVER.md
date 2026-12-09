@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#s14">14. ADVANCED SQL SERVER</a>
 │   │

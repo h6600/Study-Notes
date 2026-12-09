@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#m2">2. MONOLITHIC ARCHITECTURE (BASIC)</a>
 │   │

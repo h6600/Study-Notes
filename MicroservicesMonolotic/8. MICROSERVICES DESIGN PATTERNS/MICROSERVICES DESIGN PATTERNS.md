@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#m8">8. MICROSERVICES DESIGN PATTERNS</a>
 │   │

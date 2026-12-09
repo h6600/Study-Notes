@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#solid-and-patterns">11. SOLID PRINCIPLES AND DESIGN PATTERNS</a>
 │   │

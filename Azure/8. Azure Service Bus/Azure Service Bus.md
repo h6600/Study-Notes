@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-service-bus">8. Azure Service Bus ⭐</a>
 │   ├── <a href="#queues">Queues</a>

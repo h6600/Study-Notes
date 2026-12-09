@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <a id="s9-root"></a>
 # 9. RxJS AND REACTIVE PROGRAMMING
 

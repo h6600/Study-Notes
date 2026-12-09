@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#r13">13. REACT WITH TYPESCRIPT</a>
 │   │

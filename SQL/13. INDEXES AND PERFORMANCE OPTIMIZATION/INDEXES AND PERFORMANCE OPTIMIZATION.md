@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#s13">13. INDEXES AND PERFORMANCE OPTIMIZATION</a>
 │   │

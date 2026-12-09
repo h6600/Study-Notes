@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#n12">12. NOSQL DESIGN AND ARCHITECTURE</a>
 │   │

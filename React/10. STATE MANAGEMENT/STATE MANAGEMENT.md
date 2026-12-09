@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#r10-01">10. STATE MANAGEMENT</a>
 │   │

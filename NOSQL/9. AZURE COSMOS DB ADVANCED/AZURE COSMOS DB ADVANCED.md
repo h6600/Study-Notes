@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#n9">9. AZURE COSMOS DB ADVANCED</a>
 │   │

@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#logging-monitoring">14. LOGGING AND MONITORING</a>
 │   ├── <a href="#serilog">Serilog</a>

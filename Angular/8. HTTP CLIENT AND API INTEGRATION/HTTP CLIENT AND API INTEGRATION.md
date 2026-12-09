@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <a id="s8-root"></a>
 # 8. HTTP CLIENT AND API INTEGRATION
 

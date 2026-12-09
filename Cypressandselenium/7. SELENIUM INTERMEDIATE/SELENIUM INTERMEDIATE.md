@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#t7">7. SELENIUM INTERMEDIATE</a>
 │   │

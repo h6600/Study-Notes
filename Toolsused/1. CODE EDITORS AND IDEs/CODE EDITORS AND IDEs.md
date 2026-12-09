@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#editors">1. CODE EDITORS AND IDEs</a>
 │   ├── <a href="#visual-studio">Visual Studio</a>

@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#version-control">3. VERSION CONTROL</a>
 │   ├── <a href="#git">Git</a>

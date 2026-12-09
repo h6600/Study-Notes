@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#n7">7. AZURE COSMOS DB QUERIES</a>
 │   │

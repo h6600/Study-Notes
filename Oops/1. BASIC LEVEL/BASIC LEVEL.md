@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 # 1. BASIC LEVEL
 
 **Topic tree navigation:** Click any topic below in the Markdown preview to jump to its notes.

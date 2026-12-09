@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#react-introduction">2. REACT INTRODUCTION</a>
 │   │

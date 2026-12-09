@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#n6">6. DELEGATES, EVENTS AND LAMBDA</a>
 │   │

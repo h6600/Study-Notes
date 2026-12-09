@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <a id="angular-components"></a>
 # 3. ANGULAR COMPONENTS
 

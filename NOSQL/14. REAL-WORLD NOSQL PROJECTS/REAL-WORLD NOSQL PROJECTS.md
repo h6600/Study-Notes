@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#projects">14. REAL-WORLD NOSQL PROJECTS</a>
     │

@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#t11">11. CI/CD AND CLOUD TESTING</a>
 │   │

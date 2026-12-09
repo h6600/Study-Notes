@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#s2-root">2. BASIC SQL QUERIES</a>
 │   │

@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#n13">13. NOSQL INTERVIEW PREPARATION</a>
 │   │

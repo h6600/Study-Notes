@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#s3-root">3. SQL OPERATORS AND FUNCTIONS</a>
 │   │

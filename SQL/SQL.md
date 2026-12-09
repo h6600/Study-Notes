@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 SQL COMPLETE ROADMAP
 │
 ├── 1. SQL FUNDAMENTALS (BASIC)

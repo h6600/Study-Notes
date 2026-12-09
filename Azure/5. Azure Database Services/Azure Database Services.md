@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-database-services">5. Azure Database Services ⭐</a>
 │   ├── <a href="#azure-sql-database">Azure SQL Database</a>

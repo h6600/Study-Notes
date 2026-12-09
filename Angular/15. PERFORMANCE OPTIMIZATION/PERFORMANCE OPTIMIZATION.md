@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <a id="15-performance-optimization"></a>
 # 15. PERFORMANCE OPTIMIZATION
 

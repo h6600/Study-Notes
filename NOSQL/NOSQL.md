@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 NOSQL COMPLETE ROADMAP
 │
 ├── 1. NOSQL FUNDAMENTALS (BASIC)

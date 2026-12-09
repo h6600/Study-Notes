@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-identity-and-security">6. Azure Identity and Security ⭐</a>
 │   ├── <a href="#microsoft-entra-id">Microsoft Entra ID</a>

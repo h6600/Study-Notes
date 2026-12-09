@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#r12">12. REACT AUTHENTICATION AND SECURITY</a>
 │   │
