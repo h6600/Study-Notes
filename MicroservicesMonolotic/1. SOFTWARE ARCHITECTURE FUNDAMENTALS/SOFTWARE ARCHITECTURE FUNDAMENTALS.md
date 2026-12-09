@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#m1">1. SOFTWARE ARCHITECTURE FUNDAMENTALS</a>
 │   │

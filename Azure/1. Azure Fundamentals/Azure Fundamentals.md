@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-fundamentals">1. Azure Fundamentals</a>
 │   ├── <a href="#service-models">IaaS, PaaS, SaaS</a>

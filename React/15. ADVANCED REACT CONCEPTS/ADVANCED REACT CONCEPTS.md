@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#advanced-react">15. ADVANCED REACT CONCEPTS</a>
 │   │

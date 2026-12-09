@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#m17">17. INTERVIEW PREPARATION</a>
 │   │

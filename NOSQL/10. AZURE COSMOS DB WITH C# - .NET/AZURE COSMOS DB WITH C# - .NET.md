@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#n10">10. AZURE COSMOS DB WITH C# / .NET</a>
 │   │

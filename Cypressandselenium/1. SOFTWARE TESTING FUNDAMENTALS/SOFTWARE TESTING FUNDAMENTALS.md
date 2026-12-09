@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#t1">1. SOFTWARE TESTING FUNDAMENTALS</a>
 │   │

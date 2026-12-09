@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#fundamentals">1. C# FUNDAMENTALS (BASIC)</a>
 │   │

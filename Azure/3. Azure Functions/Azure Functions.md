@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-functions">3. Azure Functions ⭐</a>
 │   ├── <a href="#serverless-computing">Serverless Computing</a>

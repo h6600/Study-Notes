@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#m18">18. REAL-WORLD PROJECTS</a>
     │

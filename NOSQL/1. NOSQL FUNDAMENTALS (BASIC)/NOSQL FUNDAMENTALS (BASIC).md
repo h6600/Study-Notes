@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#n1">1. NOSQL FUNDAMENTALS (BASIC)</a>
 │   │

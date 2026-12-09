@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#testing-tools">9. TESTING TOOLS</a>
 │   ├── <a href="#xunit">xUnit</a>

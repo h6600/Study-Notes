@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <a id="angular-templates-and-directives"></a>
 # 4. ANGULAR TEMPLATES AND DIRECTIVES
 

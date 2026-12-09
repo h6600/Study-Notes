@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#r4">4. REACT STATE AND EVENT HANDLING</a>
 │   │

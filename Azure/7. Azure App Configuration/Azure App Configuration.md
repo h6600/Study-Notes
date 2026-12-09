@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-app-configuration">7. Azure App Configuration</a>
 │   ├── <a href="#key-value-configuration">Key-Value Configuration</a>

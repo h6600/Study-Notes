@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#r11">11. REACT UI AND STYLING</a>
 │   │

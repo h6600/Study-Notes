@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <a id="s6-root"></a>
 # 6. ANGULAR ROUTING AND NAVIGATION
 

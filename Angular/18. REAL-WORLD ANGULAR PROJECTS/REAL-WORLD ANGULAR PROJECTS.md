@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <a id="18-real-world-angular-projects"></a>
 # 18. REAL-WORLD ANGULAR PROJECTS
 

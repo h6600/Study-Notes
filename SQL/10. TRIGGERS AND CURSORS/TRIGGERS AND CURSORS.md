@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#s10">10. TRIGGERS AND CURSORS</a>
 │   │

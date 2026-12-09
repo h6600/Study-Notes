@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 REACT.JS COMPLETE ROADMAP
 │
 ├── 1. WEB DEVELOPMENT FUNDAMENTALS

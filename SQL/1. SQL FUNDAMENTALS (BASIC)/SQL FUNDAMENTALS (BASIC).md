@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#s1">1. SQL FUNDAMENTALS (BASIC)</a>
 │   │

@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#n11">11. COSMOS DB FOR MONGODB</a>
 │   │

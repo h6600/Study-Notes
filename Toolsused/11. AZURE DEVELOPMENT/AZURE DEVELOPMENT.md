@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-development">11. AZURE DEVELOPMENT</a>
 │   ├── <a href="#azure-portal">Azure Portal</a>

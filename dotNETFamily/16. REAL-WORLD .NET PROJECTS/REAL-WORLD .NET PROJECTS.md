@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#projects-root">16. REAL-WORLD .NET PROJECTS</a>
     │

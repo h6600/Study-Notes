@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#n3">3. MONGODB INTERMEDIATE</a>
 │   │

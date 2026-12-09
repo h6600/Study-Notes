@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#m11">11. KUBERNETES AND ORCHESTRATION</a>
 │   │

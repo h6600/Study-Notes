@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#nosql-database-tools">6. NOSQL DATABASE TOOLS</a>
 │   ├── <a href="#mongodb-compass">MongoDB Compass</a>

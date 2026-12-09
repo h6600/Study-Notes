@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 ARTIFICIAL INTELLIGENCE + MACHINE LEARNING
 │
 ├── 1. AI & ML FUNDAMENTALS

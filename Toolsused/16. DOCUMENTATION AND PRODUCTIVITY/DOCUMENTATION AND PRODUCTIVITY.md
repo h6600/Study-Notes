@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#documentation-productivity">16. DOCUMENTATION AND PRODUCTIVITY</a>
     ├── <a href="#microsoft-learn">Microsoft Learn</a>

@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-app-service">2. Azure App Service ⭐</a>
 │   ├── <a href="#app-service-plan">App Service Plan</a>

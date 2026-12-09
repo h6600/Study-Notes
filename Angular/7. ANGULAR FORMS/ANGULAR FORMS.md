@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <a id="s7-root"></a>
 # 7. ANGULAR FORMS
 

@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#m3">3. ADVANCED MONOLITHIC ARCHITECTURE</a>
 │   │

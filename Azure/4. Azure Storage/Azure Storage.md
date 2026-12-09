@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-storage">4. Azure Storage</a>
 │   ├── <a href="#blob-storage">Blob Storage</a>

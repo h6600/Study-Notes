@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#o-root">3. OBJECT-ORIENTED PROGRAMMING (OOPs)</a>
 │   │

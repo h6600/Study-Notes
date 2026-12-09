@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-monitoring">10. Azure Monitoring ⭐</a>
 │   ├── <a href="#application-insights">Application Insights</a>

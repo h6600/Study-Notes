@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#n10">10. FILE HANDLING AND SERIALIZATION</a>
 │   │

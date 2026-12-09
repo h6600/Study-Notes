@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#react-components">3. REACT COMPONENTS</a>
 │   │

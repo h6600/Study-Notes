@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#s8">8. DATABASE DESIGN AND NORMALIZATION</a>
 │   │

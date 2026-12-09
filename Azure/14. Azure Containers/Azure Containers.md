@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-containers">14. Azure Containers</a>
 │   ├── <a href="#docker">Docker</a>

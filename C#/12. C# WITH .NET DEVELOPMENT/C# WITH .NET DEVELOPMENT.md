@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#csharp-with-dotnet-development">12. C# WITH .NET DEVELOPMENT</a>
 │   │

@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#azure-scenarios">16. Azure Scenario-Based Questions ⭐</a>
     ├── <a href="#deploy-dotnet-api">Deploy .NET API to Azure</a>

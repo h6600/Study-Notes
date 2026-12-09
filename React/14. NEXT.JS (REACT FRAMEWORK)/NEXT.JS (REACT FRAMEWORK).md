@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#r14">14. NEXT.JS (REACT FRAMEWORK)</a>
 │   │

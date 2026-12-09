@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#frontend-development">7. FRONTEND DEVELOPMENT</a>
 │   ├── <a href="#node-js">Node.js</a>

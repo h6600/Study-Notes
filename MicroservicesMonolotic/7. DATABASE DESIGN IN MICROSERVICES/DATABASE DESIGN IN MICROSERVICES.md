@@ -1,3 +1,5 @@
+﻿Notes are prepared by Harshal Dhake
+
 <pre>
 <a href="#m7">7. DATABASE DESIGN IN MICROSERVICES</a>
 │   │
