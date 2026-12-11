@@ -1,0 +1,198 @@
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<div class="site-shell">
+  <header class="topbar">
+    <button class="brand" type="button" (click)="showLibraryHome()" aria-label="Study Notes home">
+      <span class="brand-mark">SN</span>
+      <span class="brand-copy">
+        <strong>Study Notes</strong>
+        <small>Knowledge, organized</small>
+      </span>
+    </button>
+
+    <label class="search-box">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input
+        type="search"
+        aria-label="Search all notes"
+        placeholder="Search topics, concepts, and examples"
+        [value]="searchTerm()"
+        (input)="updateSearch($event)"
+      />
+      @if (searchTerm()) {
+        <button class="clear-search" type="button" (click)="searchTerm.set('')" aria-label="Clear search">
+          ×
+        </button>
+      }
+    </label>
+
+    <div class="header-meta">
+      <span class="library-status"><span class="status-dot"></span> Personal library</span>
+      <button
+        class="menu-toggle"
+        type="button"
+        (click)="toggleSidebar()"
+        [attr.aria-expanded]="sidebarOpen()"
+        aria-label="Toggle notes navigation"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="workspace">
+    <aside class="sidebar" [class.sidebar-open]="sidebarOpen()" aria-label="Notes navigation">
+      <div class="sidebar-heading">
+        <span class="eyebrow">YOUR LIBRARY</span>
+        <span class="library-count">{{ notes().length }} notes</span>
+      </div>
+
+      <nav class="category-nav" aria-label="Note categories">
+        <button
+          class="category-button all-notes-button"
+          type="button"
+          [class.active]="activeCategory() === 'all'"
+          (click)="selectCategory('all')"
+        >
+          <span class="category-short all-short">ALL</span>
+          <span class="category-name">All notes</span>
+          <span class="category-count">{{ notes().length }}</span>
+        </button>
+
+        @for (category of categories(); track category.id) {
+          <button
+            class="category-button"
+            type="button"
+            [class.active]="activeCategory() === category.id"
+            (click)="selectCategory(category.id)"
+          >
+            <span class="category-short">{{ category.short }}</span>
+            <span class="category-name">{{ category.name }}</span>
+            <span class="category-count">{{ category.count }}</span>
+          </button>
+        }
+      </nav>
+
+      <div class="sidebar-divider"></div>
+      <div class="results-heading">
+        <span class="eyebrow">{{ searchTerm() ? 'SEARCH RESULTS' : 'TOPICS' }}</span>
+        <span class="result-count">{{ filteredNotes().length }}</span>
+      </div>
+
+      <nav class="note-nav" aria-label="Notes">
+        @if (filteredNotes().length) {
+          @for (note of filteredNotes(); track note.id) {
+            <button
+              class="note-link"
+              type="button"
+              [class.selected]="selectedId() === note.id"
+              [attr.aria-current]="selectedId() === note.id ? 'page' : null"
+              (click)="selectNote(note)"
+            >
+              <span class="note-link-title">{{ note.title }}</span>
+              <span class="note-link-category">{{ note.categoryName }}</span>
+            </button>
+          }
+        } @else if (!loading() && !loadError()) {
+          <p class="empty-search">No notes match your search. Try another keyword.</p>
+        }
+      </nav>
+
+      <div class="sidebar-footer">
+        <span class="footer-mark">SN</span>
+        <span>Made for curious minds</span>
+      </div>
+    </aside>
+
+    @if (sidebarOpen()) {
+      <button class="sidebar-backdrop" type="button" (click)="toggleSidebar()" aria-label="Close navigation"></button>
+    }
+
+    <main id="main-content" class="main-content">
+      @if (loading()) {
+        <section class="state-card" aria-live="polite">
+          <span class="loader"></span>
+          <h1>Loading your notes</h1>
+          <p>Gathering the library into one place.</p>
+        </section>
+      } @else if (loadError()) {
+        <section class="state-card error-card" role="alert">
+          <span class="state-icon">!</span>
+          <h1>Could not load the library</h1>
+          <p>{{ loadError() }}</p>
+        </section>
+      } @else if (selectedNote(); as note) {
+        <div class="reader-toolbar">
+          <div class="breadcrumbs">
+            <button type="button" (click)="showLibraryHome()">Library</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" (click)="selectCategory(note.category)">{{ note.categoryName }}</button>
+            <span aria-hidden="true">/</span>
+            <span class="breadcrumb-current">{{ note.title }}</span>
+          </div>
+          <span class="reading-label">STUDY GUIDE</span>
+        </div>
+
+        <article
+          id="top"
+          class="markdown-body"
+          [innerHTML]="renderedMarkdown()"
+          (click)="navigateTopic($event)"
+        ></article>
+        <div class="article-end">
+          <span class="end-line"></span>
+          <span>You reached the end of this note</span>
+          <span class="end-line"></span>
+        </div>
+      } @else {
+        <section class="welcome-page">
+          <div class="welcome-hero">
+            <span class="eyebrow hero-eyebrow">A LIBRARY FOR THE CURIOUS</span>
+            <h1>Learn a little.<br /><span>Build a lot.</span></h1>
+            <p>
+              Explore clear, practical study guides across software development, cloud, data,
+              AI, and more.
+            </p>
+            <div class="hero-actions">
+              <button class="primary-button" type="button" (click)="selectCategory('all')">
+                Explore all notes <span aria-hidden="true">→</span>
+              </button>
+              <span class="hero-stat"><strong>{{ notes().length }}</strong> guides <span>·</span> <strong>{{ categories().length }}</strong> subjects</span>
+            </div>
+            <div class="hero-decoration decoration-one"></div>
+            <div class="hero-decoration decoration-two"></div>
+            <div class="hero-decoration decoration-three"></div>
+          </div>
+
+          <div class="welcome-section">
+            <div class="section-heading">
+              <div>
+                <span class="eyebrow">PICK A SUBJECT</span>
+                <h2>Explore the collection</h2>
+              </div>
+              <span class="section-note">Choose a subject to browse its guides</span>
+            </div>
+
+            <div class="category-grid">
+              @for (category of categories(); track category.id) {
+                <button class="category-card" type="button" (click)="selectCategory(category.id)">
+                  <span class="card-short">{{ category.short }}</span>
+                  <span class="card-title">{{ category.name }}</span>
+                  <span class="card-bottom">
+                    <span>{{ category.count }} guides</span>
+                    <span aria-hidden="true">↗</span>
+                  </span>
+                </button>
+              }
+            </div>
+          </div>
+
+          <div class="welcome-tip">
+            <span class="tip-mark">i</span>
+            <p><strong>Tip:</strong> Search checks note titles, categories, and the full note text.</p>
+          </div>
+        </section>
+      }
+    </main>
+  </div>
+</div>
